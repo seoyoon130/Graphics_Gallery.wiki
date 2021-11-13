@@ -7,8 +7,8 @@
 
 # How to use
 1. Click button in html
-  1) Set the camera direction so that you can see the work large.
-  2) Explanation of the work came out.
+* Set the camera direction so that you can see the work large.
+* Explanation of the work came out.
 2. Using keyboard, mouse
    You can move to the work you want through the keyboard arrow key and mouse.
 
